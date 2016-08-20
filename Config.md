@@ -13,8 +13,12 @@ Each of the following files are populated at different stages of the bots runtim
 	* [Recycling/Items](#recyclingitems)
    * [KillSwitch](#killswitch)
 	* [Other](#other)
-2. [Auth.json](#authjson)
-   * [GoogleAPIKey] (#googleapikey-value)
+2. [Google Walk Config] (#google-walk-config)
+   * [UseGoogleWalk](#usegooglewalk-value)
+   * [GoogleHeuristic](#googleheuristic-value)
+   * [GoogleAPIKey](#googleapikey-value)
+   * [Cache](#cache-value)
+3. [Auth.json](#authjson)
 
 # Config.json
 
@@ -349,6 +353,19 @@ Android: Settings -> About Phone -> Info.
 
 iOS: Settings -> General -> About.
 
+## Google Walk Config
+##### UseGoogleWalk (Value)
+If `UseGoogleWalk` is `true`, HuaGreanBot will use Google routes
+
+#### GoogleHeuristic (Value)
+View more in [Travel Modes] (https://developers.google.com/maps/documentation/directions/intro?hl=pt-br#TravelModes)
+
+#### GoogleAPIKey (Value)
+If you do not have a key , let `Cache` enabled to optimize quotas consumption
+
+#### Cache(Value)
+Google has some limitations for free use 2,500 free requests per day, calculated as the sum of client-side and server-side queries; enable billing to access higher daily quotas, billed at $0.50 USD / 1000 additional requests, up to 100,000 requests daily. With `Cache` enabled, we can optimize the use.
+
 # Auth.json
 #### AuthType (Value)
 Set to `google` for Google
@@ -369,8 +386,3 @@ Pokemon Trainer Club username used when `AuthType` is set to `Ptc`
 
 #### PtcPassword (Value)
 Pokemon Trainer Club username used when `AuthType` is set to `Ptc`
-
-#### GoogleAPIKey (Value)
-Get your Key from [Google] (https://developers.google.com/maps/documentation/directions/get-api-key)
-##### Example
-`"GoogleAPIKey": "YOUR_KEY"`

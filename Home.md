@@ -2,7 +2,6 @@ Welcome to the HuaGreanBot wiki!
 # Welcome to the HuaGreanBot wiki!
 ## Sitemap
 * [Home](https://github.com/YesHereZa/HuaGreanBot/wiki)
-* [About HuaGreanBot](https://github.com/YesHereZa/HuaGreanBot/wiki/About-HuaGreanBot)
 * [FAQ](https://github.com/YesHereZa/HuaGreanBot/wiki/FAQ)
 * [Getting Started](https://github.com/YesHereZa/HuaGreanBot/wiki/Getting-Started)
  * [Compiled Release Setup](https://github.com/YesHereZa/HuaGreanBot/wiki/Compiled-Releases)

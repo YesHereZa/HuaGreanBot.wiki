@@ -1,7 +1,6 @@
 * [Home](https://github.com/YesHereZa/HuaGreanBot/wiki)
 * [Getting Started](https://github.com/YesHereZa/HuaGreanBot/wiki/Getting-Started)
  * [Compiled Release Setup](https://github.com/YesHereZa/HuaGreanBot/wiki/Compiled-Releases)
- * [Source Code Setup [DEV]](https://github.com/YesHereZa/HuaGreanBot/wiki/Source-Code)
  * [GPX Pathing Setup](https://github.com/YesHereZa/HuaGreanBot/wiki/GPX-Pathing-Setup)
  * [Using your own DeviceInfo](https://github.com/YesHereZa/HuaGreanBot/wiki/Device-Setup)
 * [Sniping Setup](https://github.com/YesHereZa/HuaGreanBot/wiki/Sniping-Setup)

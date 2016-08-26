@@ -10,5 +10,4 @@
   * [MSniper Sniping](https://github.com/YesHereZa/HuaGreanBot/wiki/MSniper-Manual-Snipping-Guide)
 * [Config](https://github.com/YesHereZa/HuaGreanBot/wiki/Config)
 * [Telegram](https://github.com/YesHereZa/HuaGreanBot/wiki/Telegram)
-* [Resources](https://github.com/YesHereZa/HuaGreanBot/wiki/Resources)
 * [Todo](https://github.com/YesHereZa/HuaGreanBot/wiki/Todo)

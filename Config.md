@@ -1,5 +1,3 @@
-Welcome to the HuaGreanBot wiki!
-
 Each of the following files are populated at different stages of the bots runtime.
 
 #Table of Contents
@@ -11,14 +9,14 @@ Each of the following files are populated at different stages of the bots runtim
 	* [Catching](#catching)
 	* [Sniping](#sniping)
 	* [Recycling/Items](#recyclingitems)
-   * [KillSwitch](#killswitch)
 	* [Other](#other)
-2. [Google Walk Config] (#google-walk-config)
-   * [UseGoogleWalk](#usegooglewalk-value)
-   * [GoogleHeuristic](#googleheuristic-value)
-   * [GoogleAPIKey](#googleapikey-value)
-   * [Cache](#cache-value)
-3. [Auth.json](#authjson)
+   * [HumanWalk Snipe Config] (https://github.com/YesHereZa/HuaGreanBot/wiki/Human-walk-snipe-config)
+   * [Google Walk Config] (#google-walk-config)
+     * [UseGoogleWalk](#usegooglewalk-value)
+     * [GoogleHeuristic](#googleheuristic-value)
+     * [GoogleAPIKey](#googleapikey-value)
+     * [Cache](#cache-value)
+2. [Auth.json](#authjson)
 
 # Config.json
 
@@ -305,13 +303,6 @@ Total amount of potion-type items to keep. HuaGreanBot will try to intelligently
 #### TotalAmountOfRevivesToKeep (Value)
 Total amount of revive-type items to keep. HuaGreanBot will try to intelligently prioritize higher revives when farming Pokestops.
 
-## KillSwitch
-#### UseKillSwitchCatch (Value)
-If `UseKillSwitchCatch` is `true`, Stop HuaGreanBot to achieve the values `CatchErrorPerHours`, `CatchEscapePerHours`, `CatchFleePerHours`, `CatchMissedPerHours`, `CatchSuccessPerHours`
-
-#### UseKillSwitchPokestops (Value)
-If `UseKillSwitchPokestops` is `true`, Stop HuaGreanBot to achieve value in `AmountPokestops`
-
 ## Other
 On startup, HuaGreanBot displays a list of the top CP/IV Pokemon in your inventory, this setting will change how many Pokemon to display.
 
@@ -367,12 +358,10 @@ If you do not have a key , let `Cache` enabled to optimize quotas consumption
 Google has some limitations for free use 2,500 free requests per day, calculated as the sum of client-side and server-side queries; enable billing to access higher daily quotas, billed at $0.50 USD / 1000 additional requests, up to 100,000 requests daily. With `Cache` enabled, we can optimize the use.
 
 # Auth.json
+## Auth Config
 #### AuthType (Value)
 Set to `google` for Google
 Set to `Ptc` for Pokemon Trainer Club
-
-#### GoogleRefreshToken (Value)
-Depreciated value not used anymore.
 
 #### GoogleUsername (Value)
 Google account username used when `AuthType` is set to `google`, username must be between quotes.  
@@ -386,3 +375,5 @@ Pokemon Trainer Club username used when `AuthType` is set to `Ptc`
 
 #### PtcPassword (Value)
 Pokemon Trainer Club username used when `AuthType` is set to `Ptc`
+
+## ProxyConfig

@@ -7,7 +7,7 @@
   * [Manual Locations](https://github.com/YesHereZa/HuaGreanBot/wiki/Manual-Locations-Sniping-Guide)
   * [Automatic Locations](https://github.com/YesHereZa/HuaGreanBot/wiki/Automatic-Locations-Sniping-Guide)
   * [Human-Walk Sniping](https://github.com/YesHereZa/HuaGreanBot/wiki/Human-walk-snipe-config)
-  * [MSniper Sniping](https://github.com/YesHereZa/HuaGreanBot/wiki/MSniper-Manual-Snipping-Guide)
+  * [HSniper Sniping](https://github.com/YesHereZa/HuaGreanBot/wiki/HSniper-Manual-Sniping-Guide)
 * [Config](https://github.com/YesHereZa/HuaGreanBot/wiki/Config)
 * [Telegram](https://github.com/YesHereZa/HuaGreanBot/wiki/Telegram)
 * [Todo](https://github.com/YesHereZa/HuaGreanBot/wiki/Todo)
